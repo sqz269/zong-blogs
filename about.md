@@ -1,4 +1,3 @@
 # About
 
-This is where you put the contents of your *About* page. Like all your pages, it's in [Markdown](https://guides.github.com/features/mastering-markdown/) format.
-
+Hey, I am Zong, currently a 4th year student at Georgia Tech studying computer science, with a concentration on computing systems. This is my blog, where I write about interesting problems or papers I've came across, or some other stuff.
